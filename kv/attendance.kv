@@ -1,0 +1,135 @@
+<AttendanceScreen>:
+
+    md_bg_color: 0.96,0.98,0.96,1
+
+
+    MDBoxLayout:
+
+        orientation: "vertical"
+
+        padding: "20dp"
+
+        spacing: "10dp"
+
+
+
+        MDLabel:
+
+            text: root.title
+
+            font_name: "Sahel"
+
+            halign: "right"
+
+            valign: "center"
+
+            text_size: self.size
+
+            font_size: "30sp"
+
+            size_hint_y: None
+
+            height: "60dp"
+
+
+
+        MDLabel:
+
+            id: today_info
+
+            text: root.today_text
+
+            font_name: "Sahel"
+
+            halign: "right"
+
+            valign: "center"
+
+            text_size: self.size
+
+            size_hint_y: None
+
+            height: "70dp"
+
+            font_size: "18sp"
+
+
+
+        MDTextField:
+
+            id: search_input
+
+            hint_text: "جستجوی نام"
+
+            font_name: "Sahel"
+
+            mode: "rectangle"
+
+            halign: "right"
+
+            size_hint_y: None
+
+            height: "55dp"
+
+            on_text:
+
+                root.search_people(self.text)
+
+
+
+        MDLabel:
+
+            id: selected_info
+
+            text: root.selected_text
+
+            font_name: "Sahel"
+
+            halign: "right"
+
+            valign: "center"
+
+            text_size: self.size
+
+            size_hint_y: None
+
+            height: "40dp"
+
+
+
+        ScrollView:
+
+
+            MDBoxLayout:
+
+                id: attendance_list
+
+                orientation: "vertical"
+
+                spacing: "10dp"
+
+                padding: "5dp"
+
+                size_hint_y: None
+
+                height: self.minimum_height
+
+
+
+        MDRaisedButton:
+
+            text: root.button_text
+
+            font_name: "Sahel"
+
+            pos_hint:
+
+                {"center_x":0.5}
+
+            size_hint_y: None
+
+            height: "50dp"
+
+            on_release:
+
+                root.save_attendance()

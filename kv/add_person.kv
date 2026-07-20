@@ -1,0 +1,150 @@
+<AddPersonScreen>:
+
+    md_bg_color: 0.96,0.98,0.96,1
+
+
+    MDBoxLayout:
+
+        orientation: "vertical"
+
+        padding: "20dp"
+
+        spacing: "12dp"
+
+
+
+        MDLabel:
+
+            text: root.title
+
+            font_name: "Sahel"
+
+            halign: "center"
+
+            valign: "center"
+
+            text_size: self.size
+
+            font_size: "30sp"
+
+            size_hint_y: None
+
+            height: "60dp"
+
+
+
+
+
+        MDTextField:
+
+            id: name
+
+            font_name: "Sahel"
+
+            hint_text: root.name_hint
+
+            mode: "rectangle"
+
+            halign: "right"
+
+
+
+
+
+        MDTextField:
+
+            id: family
+
+            font_name: "Sahel"
+
+            hint_text: root.family_hint
+
+            mode: "rectangle"
+
+            halign: "right"
+
+
+
+
+
+        MDTextField:
+
+            id: national_id
+
+            font_name: "Sahel"
+
+            hint_text: root.national_id_hint
+
+            mode: "rectangle"
+
+            halign: "right"
+
+
+
+
+
+        MDTextField:
+
+            id: birth
+
+            font_name: "Sahel"
+
+            hint_text: root.birth_hint
+
+            helper_text: root.birth_help
+
+            helper_text_mode: "on_focus"
+
+            mode: "rectangle"
+
+            halign: "right"
+
+
+
+
+
+        MDRaisedButton:
+
+            text: root.choose_photo_text
+
+            font_name: "Sahel"
+
+            pos_hint: {"center_x":0.5}
+
+            on_release:
+
+                root.choose_photo()
+
+
+
+
+
+        MDLabel:
+
+            id: photo_label
+
+            text: root.no_photo_text
+
+            font_name: "Sahel"
+
+            halign: "center"
+
+            valign: "center"
+
+            text_size: self.size
+
+
+
+
+
+        MDRaisedButton:
+
+            text: root.save_text
+
+            font_name: "Sahel"
+
+            pos_hint: {"center_x":0.5}
+
+            on_release:
+
+                root.save_person()

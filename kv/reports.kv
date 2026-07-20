@@ -1,0 +1,96 @@
+<ReportsScreen>:
+
+    md_bg_color: 0.96,0.98,0.96,1
+
+
+    MDBoxLayout:
+
+        orientation: "vertical"
+
+        padding: "20dp"
+
+        spacing: "10dp"
+
+
+
+        MDLabel:
+
+            text: root.title
+
+            font_name: "Sahel"
+
+            halign: "center"
+
+            valign: "center"
+
+            text_size: self.size
+
+            font_size: "30sp"
+
+            size_hint_y: None
+
+            height: "60dp"
+
+
+
+
+        MDTextField:
+
+            hint_text: root.search_hint
+
+            font_name: "Sahel"
+
+            mode: "rectangle"
+
+            halign: "right"
+
+            size_hint_y: None
+
+            height: "55dp"
+
+            on_text:
+
+                root.search_report(self.text)
+
+
+
+
+
+        ScrollView:
+
+
+            MDBoxLayout:
+
+                id: report_list
+
+                orientation: "vertical"
+
+                spacing: "12dp"
+
+                padding: "10dp"
+
+                size_hint_y: None
+
+                height: self.minimum_height
+
+
+
+
+
+        MDRaisedButton:
+
+            text: root.excel_button
+
+            font_name: "Sahel"
+
+            pos_hint:
+
+                {"center_x":0.5}
+
+            size_hint_y: None
+
+            height: "50dp"
+
+            on_release:
+
+                root.export_excel()

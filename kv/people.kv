@@ -1,0 +1,93 @@
+<PeopleScreen>:
+
+
+    md_bg_color: 0.96,0.98,0.96,1
+
+
+
+    MDBoxLayout:
+
+        orientation: "vertical"
+
+        padding: "20dp"
+
+        spacing: "15dp"
+
+
+
+        MDLabel:
+
+            text: root.title
+
+            font_name: "Sahel"
+
+            halign: "center"
+
+            valign: "center"
+
+            text_size: self.size
+
+            font_size: "30sp"
+
+            size_hint_y: None
+
+            height: "50dp"
+
+
+
+
+
+        MDTextField:
+
+            id: search
+
+            font_name: "Sahel"
+
+            hint_text: root.search_hint
+
+            halign: "right"
+
+            size_hint_y: None
+
+            height: "55dp"
+
+
+
+
+
+        MDRaisedButton:
+
+            text: root.add_button
+
+            font_name: "Sahel"
+
+            size_hint_x: None
+
+            width: "180dp"
+
+            pos_hint: {"center_x":0.5}
+
+            on_release:
+
+                root.open_add_person()
+
+
+
+
+
+        ScrollView:
+
+
+            MDBoxLayout:
+
+                id: people_list
+
+                orientation: "vertical"
+
+                padding: "5dp"
+
+                spacing: "10dp"
+
+                size_hint_y: None
+
+                height: self.minimum_height

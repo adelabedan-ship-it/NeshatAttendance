@@ -1,0 +1,51 @@
+[
+    {
+        "name": "ali",
+        "family": "عتل",
+        "national_id": "1234",
+        "birth": "1400\\09\\23",
+        "photo": "assets/photos/photo_2026-05-22_14-07-23.jpg"
+    },
+    {
+        "name": "فلی",
+        "family": "rderf",
+        "national_id": "4321",
+        "birth": "1344\\08\\12",
+        "photo": ""
+    },
+    {
+        "name": "علی",
+        "family": "غلیی",
+        "national_id": "4567",
+        "birth": "1354\\09\\11",
+        "photo": ""
+    },
+    {
+        "name": "علی",
+        "family": "احمدی",
+        "national_id": "",
+        "birth": "",
+        "photo": ""
+    },
+    {
+        "name": "علس",
+        "family": "",
+        "national_id": "",
+        "birth": "",
+        "photo": ""
+    },
+    {
+        "name": "فلب",
+        "family": "",
+        "national_id": "",
+        "birth": "",
+        "photo": ""
+    },
+    {
+        "name": "علی",
+        "family": "",
+        "national_id": "",
+        "birth": "",
+        "photo": ""
+    }
+]

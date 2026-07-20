@@ -1,0 +1,123 @@
+#:import PersianTextField utils.persian_input.PersianTextField
+
+
+<PersonDetailScreen>:
+
+    md_bg_color: 0.96,0.98,0.96,1
+
+
+    MDBoxLayout:
+
+        orientation: "vertical"
+
+        padding: "20dp"
+
+        spacing: "15dp"
+
+
+
+        MDLabel:
+
+            text: "ویرایش اطلاعات فرد"
+
+            font_name: "Sahel"
+
+            halign: "center"
+
+            valign: "center"
+
+            text_size: self.size
+
+            font_size: "30sp"
+
+            size_hint_y: None
+
+            height: "60dp"
+
+
+
+
+
+        PersianTextField:
+
+            id: name
+
+            font_name: "Sahel"
+
+            hint_text: "نام"
+
+            mode: "rectangle"
+
+            halign: "right"
+
+            multiline: False
+
+
+
+
+
+        PersianTextField:
+
+            id: family
+
+            font_name: "Sahel"
+
+            hint_text: "نام خانوادگی"
+
+            mode: "rectangle"
+
+            halign: "right"
+
+            multiline: False
+
+
+
+
+
+        PersianTextField:
+
+            id: national_id
+
+            font_name: "Sahel"
+
+            hint_text: "کد ملی"
+
+            mode: "rectangle"
+
+            halign: "right"
+
+            multiline: False
+
+
+
+
+
+        PersianTextField:
+
+            id: birth
+
+            font_name: "Sahel"
+
+            hint_text: "تاریخ تولد"
+
+            mode: "rectangle"
+
+            halign: "right"
+
+            multiline: False
+
+
+
+
+
+        MDRaisedButton:
+
+            text: "ذخیره تغییرات"
+
+            font_name: "Sahel"
+
+            pos_hint: {"center_x":0.5}
+
+            on_release:
+
+                root.save_changes()

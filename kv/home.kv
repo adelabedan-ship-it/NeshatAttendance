@@ -1,0 +1,284 @@
+<HomeScreen>:
+
+    md_bg_color: 0.95, 0.95, 0.95, 1
+
+
+    MDBoxLayout:
+
+        orientation: "vertical"
+
+        padding: "20dp"
+
+        spacing: "15dp"
+
+
+        MDLabel:
+
+            text: root.title
+
+            font_name: "Sahel"
+
+            halign: "center"
+
+            font_size: "30sp"
+
+            size_hint_y: None
+
+            height: "60dp"
+
+
+
+        MDLabel:
+
+            text: root.subtitle
+
+            font_name: "Sahel"
+
+            halign: "center"
+
+            font_size: "17sp"
+
+            size_hint_y: None
+
+            height: "40dp"
+
+
+
+        MDGridLayout:
+
+            cols: 2
+
+            spacing: "15dp"
+
+            padding: "10dp"
+
+            size_hint_y: None
+
+            height: self.minimum_height
+
+
+
+            MDCard:
+
+                size_hint_y: None
+
+                height: "150dp"
+
+                radius: [20]
+
+                elevation: 5
+
+                on_release:
+
+                    root.manager.current = "people"
+
+
+                MDBoxLayout:
+
+                    orientation: "vertical"
+
+                    padding: "10dp"
+
+                    spacing: "5dp"
+
+
+                    MDLabel:
+
+                        text: "👥"
+
+                        halign: "center"
+
+                        font_size: "35sp"
+
+
+                    MDLabel:
+
+                        text: root.people_title
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "20sp"
+
+
+
+                    MDLabel:
+
+                        text: root.people_subtitle
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "14sp"
+
+
+
+            MDCard:
+
+                size_hint_y: None
+
+                height: "150dp"
+
+                radius: [20]
+
+                elevation: 5
+
+                on_release:
+
+                    root.manager.current = "attendance"
+
+
+                MDBoxLayout:
+
+                    orientation: "vertical"
+
+                    padding: "10dp"
+
+                    spacing: "5dp"
+
+
+                    MDLabel:
+
+                        text: "✅"
+
+                        halign: "center"
+
+                        font_size: "35sp"
+
+
+
+                    MDLabel:
+
+                        text: root.attendance_title
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "20sp"
+
+
+
+                    MDLabel:
+
+                        text: root.attendance_subtitle
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "14sp"
+
+
+
+            MDCard:
+
+                size_hint_y: None
+
+                height: "150dp"
+
+                radius: [20]
+
+                elevation: 5
+
+                on_release:
+
+                    root.manager.current = "reports"
+
+
+                MDBoxLayout:
+
+                    orientation: "vertical"
+
+                    padding: "10dp"
+
+                    spacing: "5dp"
+
+
+                    MDLabel:
+
+                        text: "📊"
+
+                        halign: "center"
+
+                        font_size: "35sp"
+
+
+
+                    MDLabel:
+
+                        text: root.reports_title
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "20sp"
+
+
+
+                    MDLabel:
+
+                        text: root.reports_subtitle
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "14sp"
+
+
+
+            MDCard:
+
+                size_hint_y: None
+
+                height: "150dp"
+
+                radius: [20]
+
+                elevation: 5
+
+
+                MDBoxLayout:
+
+                    orientation: "vertical"
+
+                    padding: "10dp"
+
+                    spacing: "5dp"
+
+
+                    MDLabel:
+
+                        text: "⚙️"
+
+                        halign: "center"
+
+                        font_size: "35sp"
+
+
+
+                    MDLabel:
+
+                        text: root.settings_title
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "20sp"
+
+
+
+                    MDLabel:
+
+                        text: root.settings_subtitle
+
+                        font_name: "Sahel"
+
+                        halign: "center"
+
+                        font_size: "14sp"
